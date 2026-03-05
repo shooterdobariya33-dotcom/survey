@@ -1,0 +1,94 @@
+/* General Reset & Layout */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+main {
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+/* Input Group Styling */
+div {
+    margin-bottom: 1.2rem;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #555;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box; /* Ensures padding doesn't affect width */
+    transition: border-color 0.3s ease;
+}
+
+input:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+/* Styling that "Submit" link to look like a Button */
+a {
+    display: block;
+    text-align: center;
+    background-color: #007bff;
+    color: white;
+    padding: 12px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-top: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+a:hover {
+    background-color: #0056b3;
+}
+
+/* ... Keep the previous styles from above ... */
+
+/* Mobile Responsive Adjustments */
+@media screen and (max-width: 480px) {
+    body {
+        align-items: flex-start; /* Aligns to top so user can scroll naturally */
+        padding: 20px;
+    }
+
+    main {
+        padding: 1.5rem;
+        margin-top: 20px;
+        width: 100%; /* Take up full width on small screens */
+    }
+
+    h1 {
+        font-size: 1.5rem; /* Slightly smaller text for small screens */
+    }
+
+    input, a {
+        padding: 14px; /* Larger tap targets for fingers */
+        font-size: 16px; /* Prevents iOS from zooming in on focus */
+    }
+}
